@@ -5,6 +5,8 @@
 This project explores customer shopping behaviour using a retail dataset containing 3,900 customer records and 18 columns. The objective is to understand purchasing patterns and examine how customer demographics, product categories, discounts, subscriptions, and shipping preferences relate to spending.
 
 The project follows an end-to-end data analysis workflow using Python, SQL, and Power BI.
+## Dashboard Preview 
+![powerBI dashboard](images/dashboard.png)
 
 ## Tools & Technologies
 
