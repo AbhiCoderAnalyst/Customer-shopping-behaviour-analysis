@@ -25,8 +25,14 @@ The project follows an end-to-end data analysis workflow using Python, SQL, and 
 ### 2. Data Analysis — SQL
 
 Used SQL queries to investigate different aspects of customer shopping behaviour, including:
-
-- Revenue distribution across gender and subscription status.
+- top items by avg rating:
+["Gloves"-3.86,
+"Sandals"-3.84,
+"Boots"-3.82,
+"Hat"-3.80]
+- Revenue distribution across gender and subscription status:
+[75191-"Female",
+157890-"Male"]
 - Product ratings and purchasing patterns.
 - Average purchase amount across shipping types and seasons.
 - Discount usage and customer segmentation.
