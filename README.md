@@ -25,21 +25,33 @@ The project follows an end-to-end data analysis workflow using Python, SQL, and 
 ### 2. Data Analysis — SQL
 
 Used SQL queries to investigate different aspects of customer shopping behaviour, including:
-- top items by avg rating:
-["Gloves"-3.86,
-"Sandals"-3.84,
-"Boots"-3.82,
-"Hat"-3.80]
-- Revenue distribution across gender and subscription status:
-[75191-"Female",
-157890-"Male"]
-- Product ratings and purchasing patterns.
+
+- **Top-rated Items (by Average Rating):**
+  - Gloves: 3.86
+  - Sandals: 3.84
+  - Boots: 3.82
+  - Hat: 3.80
+
+- **Total Purchase Amount by Gender:**
+  - Male: $157,890
+  - Female: $75,191
+
+- **Category Comparison (by Average Purchase Amount):**
+  - Footwear: $60.26
+  - Clothing: $60.03
+  - Accessories: $59.84
+  - Outerwear: $57.17
+
+Additional analysis covered:
+
 - Average purchase amount across shipping types and seasons.
 - Discount usage and customer segmentation.
 - Top-performing products across categories and seasons.
+- Subscription status and purchasing patterns.
 - Purchasing behaviour across age groups and locations.
+- Purchase frequency across different products.
 
-The analysis uses aggregations, conditional expressions, subqueries, and window functions.
+The analysis uses aggregate functions, conditional expressions, subqueries, and window functions.
 
 ### 3. Dashboard Development — Power BI
 
@@ -79,3 +91,9 @@ Customer-shopping-behaviour-analysis/
 4. Open `queries.sql` in a PostgreSQL client and execute the queries.
 
 5. Open `customer_behaviour.pbix` in Power BI Desktop to explore the dashboard.
+
+## Limitations
+
+- The dataset contains customer-level records rather than a detailed transaction history.
+- It does not contain transaction dates, so monthly or quarterly purchasing trends cannot be examined.
+- The analysis is descriptive and identifies patterns in the available data. It does not establish causal relationships.
